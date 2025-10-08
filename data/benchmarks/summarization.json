@@ -1,0 +1,143 @@
+{
+  "name": "summarization",
+  "type": "summarization",
+  "description": "Text summarization quality benchmark",
+  "metrics": [
+    "conciseness",
+    "coverage",
+    "coherence"
+  ],
+  "examples": [
+    {
+      "id": "sum_001",
+      "question": "Summarize the following article about climate change in 2-3 sentences.",
+      "ground_truth": "Climate change is accelerating due to increased greenhouse gas emissions from human activities. Rising global temperatures are causing extreme weather events, sea level rise, and ecosystem disruption. Immediate action is needed to reduce emissions and transition to renewable energy.",
+      "context": [
+        "Climate change represents one of the most pressing challenges facing humanity in the 21st century. Scientific evidence overwhelmingly shows that human activities, particularly the burning of fossil fuels and deforestation, have dramatically increased greenhouse gas concentrations in the atmosphere. This has led to a measurable increase in global average temperatures over the past century. The consequences of this warming are far-reaching and include more frequent and severe weather events such as hurricanes, droughts, and floods. Sea levels are rising due to thermal expansion and melting ice sheets, threatening coastal communities worldwide. Ecosystems are being disrupted, with many species facing extinction due to rapidly changing habitats. The scientific community emphasizes that immediate and substantial reductions in greenhouse gas emissions are necessary to limit warming and avoid the most catastrophic impacts. Transitioning to renewable energy sources, improving energy efficiency, and protecting natural carbon sinks like forests are critical steps needed to address this global crisis."
+      ],
+      "metadata": {
+        "difficulty": "easy",
+        "domain": "environment",
+        "source": "synthetic"
+      }
+    },
+    {
+      "id": "sum_002",
+      "question": "Provide a brief summary of this machine learning research paper abstract.",
+      "ground_truth": "Researchers developed a new neural architecture that improves few-shot learning performance by 15% over previous methods. The approach uses meta-learning with adaptive feature extraction, showing strong results across multiple benchmark datasets.",
+      "context": [
+        "In this paper, we present a novel neural architecture for few-shot learning that achieves state-of-the-art results across multiple benchmark datasets. Our approach combines meta-learning principles with an adaptive feature extraction mechanism that dynamically adjusts to the characteristics of each task. We introduce a hierarchical attention module that selectively focuses on the most discriminative features for the given few-shot scenario. Experiments on miniImageNet, tieredImageNet, and CIFAR-FS demonstrate that our method outperforms previous approaches by an average of 15% in 5-shot classification accuracy. We also conduct extensive ablation studies to validate the contribution of each component in our architecture. Furthermore, we show that our model exhibits strong generalization capabilities when transferred to entirely new domains with minimal fine-tuning. The code and pre-trained models are made available to facilitate future research in this area."
+      ],
+      "metadata": {
+        "difficulty": "medium",
+        "domain": "ai",
+        "source": "synthetic"
+      }
+    },
+    {
+      "id": "sum_003",
+      "question": "Summarize the main points of this product description.",
+      "ground_truth": "This wireless noise-canceling headphone features 30-hour battery life, premium sound quality, and comfortable design. It includes adaptive noise cancellation, multi-device connectivity, and voice assistant integration.",
+      "context": [
+        "Introducing the ProSound X500 Wireless Noise-Canceling Headphones - your perfect companion for immersive audio experiences. These premium over-ear headphones feature advanced active noise cancellation technology that adapts to your environment, blocking out unwanted ambient noise while preserving the clarity of your music. With an impressive 30-hour battery life on a single charge, you can enjoy uninterrupted listening throughout your day. The headphones are equipped with custom-tuned 40mm drivers that deliver rich, balanced sound across all frequencies, from deep bass to crisp highs. Comfort is paramount with memory foam ear cushions and an adjustable headband designed for extended wear. Smart features include multi-device connectivity allowing seamless switching between your phone, tablet, and computer, as well as integrated voice assistant support for hands-free control. The foldable design and included carrying case make these headphones perfect for travel. Available in three colors: Midnight Black, Arctic Silver, and Rose Gold."
+      ],
+      "metadata": {
+        "difficulty": "easy",
+        "domain": "product",
+        "source": "synthetic"
+      }
+    },
+    {
+      "id": "sum_004",
+      "question": "Summarize this news article about economic developments.",
+      "ground_truth": "The Federal Reserve raised interest rates by 0.25% to combat inflation, marking the fifth increase this year. While inflation has moderated, officials remain cautious about declaring victory. The decision affects mortgages, loans, and consumer spending.",
+      "context": [
+        "The Federal Reserve announced a quarter-point interest rate increase today, bringing the benchmark rate to its highest level in 15 years as policymakers continue their fight against persistent inflation. This marks the fifth rate hike of the year, though the pace of increases has slowed from the aggressive half-point moves seen earlier in the year. Fed Chair Jerome Powell stated that while inflation has shown signs of moderating from its peak levels, it remains above the central bank's 2% target, necessitating continued vigilance. The decision was unanimous among voting members of the Federal Open Market Committee. Economic data released last month showed inflation cooling to 4.2% annually, down from the 9.1% peak reached last summer, but still well above comfortable levels. The rate increases have already begun to impact various sectors of the economy, with mortgage rates climbing above 7% and affecting housing affordability. Consumer spending has remained resilient despite higher borrowing costs, though some sectors are showing signs of strain. Analysts are divided on whether additional rate hikes will be necessary, with some arguing that the full effects of previous increases have yet to be felt in the economy."
+      ],
+      "metadata": {
+        "difficulty": "medium",
+        "domain": "economics",
+        "source": "synthetic"
+      }
+    },
+    {
+      "id": "sum_005",
+      "question": "Create a concise summary of this technical documentation.",
+      "ground_truth": "The API uses REST architecture with JSON responses. Authentication requires an API key in the header. Rate limits are 1000 requests/hour for free tier and 10000 for premium. All endpoints support pagination and filtering.",
+      "context": [
+        "This API documentation covers version 2.0 of our RESTful web service. The API follows standard REST architectural principles and returns responses in JSON format. Authentication is required for all endpoints and is implemented using API keys that must be included in the Authorization header of each request. To obtain an API key, users must register for an account through our developer portal. Rate limiting is enforced to ensure fair usage across all clients. Free tier users are limited to 1,000 requests per hour, while premium subscribers can make up to 10,000 requests per hour. All list endpoints support pagination using the 'page' and 'limit' query parameters, with a maximum of 100 items per page. Filtering is available on most endpoints using query parameters that correspond to resource fields. For example, to filter users by status, include '?status=active' in the request URL. The API supports both GET requests for retrieving data and POST/PUT/PATCH requests for creating and updating resources. DELETE requests are used to remove resources. All timestamps are returned in ISO 8601 format in UTC timezone. Error responses include appropriate HTTP status codes and detailed error messages in the response body."
+      ],
+      "metadata": {
+        "difficulty": "medium",
+        "domain": "technical",
+        "source": "synthetic"
+      }
+    },
+    {
+      "id": "sum_006",
+      "question": "Summarize the key findings from this medical research study.",
+      "ground_truth": "A clinical trial of 500 patients found that the new medication reduced symptoms by 45% compared to placebo with minimal side effects. The treatment was particularly effective in early-stage patients and showed sustained benefits over 12 months.",
+      "context": [
+        "This randomized, double-blind, placebo-controlled clinical trial evaluated the efficacy and safety of a novel therapeutic compound in treating moderate to severe cases of the condition. The study enrolled 500 participants across 25 medical centers, with patients randomly assigned to either the treatment group (n=250) or placebo group (n=250). The primary endpoint was symptom reduction at 12 weeks, measured using the standardized clinical assessment scale. Results showed that patients receiving the active treatment experienced a 45% reduction in symptom severity compared to 12% in the placebo group (p<0.001), meeting the study's primary endpoint with high statistical significance. Secondary endpoints included quality of life measures and long-term symptom control. The treatment group demonstrated significant improvements in daily functioning scores and reported better overall well-being. Subgroup analysis revealed that the medication was particularly effective in patients with early-stage disease, showing up to 60% symptom reduction in this population. The safety profile was favorable, with only mild to moderate side effects reported, primarily including headache (15% of patients) and mild gastrointestinal discomfort (10% of patients). No serious adverse events were attributed to the study medication. Follow-up assessments at 6 and 12 months showed sustained therapeutic benefits in the treatment group, suggesting durable efficacy. These findings support the potential of this compound as a first-line treatment option, though longer-term studies are warranted to fully establish its safety and efficacy profile."
+      ],
+      "metadata": {
+        "difficulty": "hard",
+        "domain": "medical",
+        "source": "synthetic"
+      }
+    },
+    {
+      "id": "sum_007",
+      "question": "Provide a summary of this historical event description.",
+      "ground_truth": "The moon landing on July 20, 1969, was a historic achievement when Apollo 11 astronauts Armstrong and Aldrin became the first humans on the moon. The mission demonstrated American technological superiority during the Space Race and inspired future space exploration.",
+      "context": [
+        "On July 20, 1969, humanity achieved one of its greatest technological triumphs when NASA's Apollo 11 mission successfully landed two astronauts on the surface of the Moon. Commander Neil Armstrong and Lunar Module Pilot Edwin 'Buzz' Aldrin became the first and second humans to walk on the lunar surface, while Command Module Pilot Michael Collins orbited above. Armstrong's first words upon stepping onto the Moon - 'That's one small step for man, one giant leap for mankind' - became one of the most iconic quotes in history. The mission was the culmination of nearly a decade of intensive effort following President John F. Kennedy's 1961 declaration that America would land a man on the Moon before the decade's end. The Space Race between the United States and Soviet Union had driven rapid advancement in rocket technology, computing, and aerospace engineering. The astronauts spent approximately 2.5 hours outside the spacecraft, collecting rock samples, conducting experiments, and planting the American flag. The successful mission was watched by an estimated 600 million people worldwide, representing about one-fifth of the global population at the time. The achievement demonstrated American technological superiority during the Cold War era and inspired generations of scientists, engineers, and space enthusiasts. The lunar samples returned by Apollo 11 and subsequent missions have provided invaluable scientific data about the Moon's composition and the early solar system."
+      ],
+      "metadata": {
+        "difficulty": "easy",
+        "domain": "history",
+        "source": "synthetic"
+      }
+    },
+    {
+      "id": "sum_008",
+      "question": "Summarize this software release notes.",
+      "ground_truth": "Version 3.0 introduces a new UI design, dark mode, and performance improvements with 40% faster load times. Security updates include two-factor authentication and encrypted backups. Several bugs were fixed, and the app now supports five additional languages.",
+      "context": [
+        "Release Notes - Version 3.0.0. We're excited to announce the latest major release of our application, featuring significant improvements and new capabilities. User Interface: Complete redesign of the application interface with a modern, intuitive layout. Introduced system-wide dark mode support for reduced eye strain during extended use. Improved navigation with a redesigned sidebar and quick action menu. Performance: Optimized database queries resulting in 40% faster application load times. Reduced memory footprint by 25% through code optimization. Implemented lazy loading for images and heavy components. Security: Added two-factor authentication support for enhanced account security. Implemented end-to-end encryption for cloud backups. Updated all dependencies to address known security vulnerabilities. New Features: Collaborative editing allowing multiple users to work on documents simultaneously. Advanced search with filters and saved search templates. Integration with popular third-party services including Slack, Trello, and Google Workspace. Export functionality now supports PDF, DOCX, and Markdown formats. Bug Fixes: Resolved issue causing application crash when importing large files. Fixed synchronization problem affecting offline mode. Corrected text rendering issues on high-DPI displays. Localization: Added support for Spanish, French, German, Japanese, and Mandarin Chinese. Improved translation quality for existing supported languages. Known Issues: Some users may experience delayed notifications on Android devices (fix planned for 3.0.1). Calendar widget may not display correctly on older iOS versions."
+      ],
+      "metadata": {
+        "difficulty": "medium",
+        "domain": "software",
+        "source": "synthetic"
+      }
+    },
+    {
+      "id": "sum_009",
+      "question": "Summarize this business strategy document excerpt.",
+      "ground_truth": "The company plans to expand into Asian markets over the next three years, focusing on digital products and strategic partnerships. Key investments include R&D, marketing, and local teams. Success metrics include 30% revenue growth and 5 million new customers.",
+      "context": [
+        "Strategic Plan 2024-2027: International Expansion Initiative. This document outlines our comprehensive strategy for expanding operations into the Asia-Pacific region over the next three years. Market Analysis: Our research indicates significant growth opportunities in Southeast Asian and Indian markets, where digital adoption is accelerating rapidly and competition in our sector remains fragmented. We have identified Singapore, Indonesia, India, and Vietnam as priority markets based on market size, regulatory environment, and growth potential. Strategic Objectives: Achieve 30% year-over-year revenue growth in target markets. Acquire 5 million new customers across the region by end of 2027. Establish brand recognition as a top-three player in each market. Build sustainable competitive advantages through localization and partnerships. Implementation Approach: Phase 1 (2024): Market entry in Singapore and establishment of regional headquarters. Recruit local leadership team and build core operational capabilities. Phase 2 (2025-2026): Expansion into Indonesia and India with adapted product offerings. Form strategic partnerships with local distributors and technology providers. Phase 3 (2027): Consolidation and optimization of operations across all markets. Launch region-specific product innovations. Investment Requirements: Total investment of $150 million over three years, allocated as follows: Product Development and R&D: $50 million for localizing offerings and developing region-specific features. Marketing and Brand Building: $60 million for customer acquisition and brand awareness campaigns. Operations and Infrastructure: $40 million for establishing local offices, hiring teams, and building supply chain capabilities. Risk Mitigation: Regulatory compliance frameworks adapted to each market's requirements. Currency hedging strategies to manage exchange rate volatility. Phased approach allows for learning and adjustment between markets."
+      ],
+      "metadata": {
+        "difficulty": "hard",
+        "domain": "business",
+        "source": "synthetic"
+      }
+    },
+    {
+      "id": "sum_010",
+      "question": "Create a brief summary of this scientific discovery announcement.",
+      "ground_truth": "Scientists discovered a new species of deep-sea organism at 3000 meters depth with unique bioluminescent properties. The creature has adapted to extreme pressure and darkness, offering insights into evolution and potential biotechnology applications.",
+      "context": [
+        "Marine biologists from the International Ocean Research Institute have announced the discovery of a previously unknown species of deep-sea cephalopod, found at depths exceeding 3,000 meters in the Mariana Trench. The organism, tentatively named Luminoctopus abyssalis, exhibits extraordinary bioluminescent capabilities unlike any previously documented marine species. The creature was first observed during a deep-sea exploration mission using advanced remotely operated vehicles (ROVs) equipped with specialized lighting and imaging systems. What makes this discovery particularly remarkable is the organism's unique light-producing mechanism, which generates patterns of blue and green bioluminescence across its body in what researchers believe may be a form of communication or camouflage. The species has adapted to survive in one of Earth's most extreme environments, withstanding crushing pressures of over 300 atmospheres and near-freezing temperatures in complete darkness. Preliminary analysis of collected specimens reveals several novel proteins and enzymes that enable these adaptations, which could have significant implications for biotechnology and pharmaceutical research. The discovery adds to our understanding of life's resilience and adaptability in extreme environments, potentially informing the search for life on other planets where extreme conditions prevail. Dr. Sarah Chen, lead researcher on the project, stated that this finding underscores how much of Earth's biodiversity remains unexplored, particularly in the deep ocean which covers more than 60% of our planet's surface yet remains largely unmapped and unstudied. The team plans to continue monitoring the species and studying its ecology, behavior, and evolutionary adaptations. Full genomic sequencing is currently underway to better understand the genetic basis of its unique characteristics."
+      ],
+      "metadata": {
+        "difficulty": "medium",
+        "domain": "science",
+        "source": "synthetic"
+      }
+    }
+  ]
+}
+

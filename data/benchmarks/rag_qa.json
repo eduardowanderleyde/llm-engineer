@@ -1,0 +1,175 @@
+{
+  "name": "rag_qa",
+  "type": "rag_qa",
+  "description": "RAG-based Question Answering benchmark",
+  "metrics": [
+    "context_precision",
+    "context_recall",
+    "answer_relevancy",
+    "faithfulness"
+  ],
+  "examples": [
+    {
+      "id": "rag_001",
+      "question": "What is Retrieval-Augmented Generation (RAG)?",
+      "ground_truth": "RAG is a technique that enhances LLM outputs by retrieving relevant information from external knowledge bases before generating responses.",
+      "context": [
+        "Retrieval-Augmented Generation (RAG) is an AI framework that combines retrieval mechanisms with generative models.",
+        "RAG works by first retrieving relevant documents from a knowledge base, then using those documents as context for the language model to generate more accurate responses.",
+        "The main advantage of RAG is that it allows LLMs to access up-to-date information without retraining the model."
+      ],
+      "metadata": {
+        "difficulty": "easy",
+        "domain": "ai",
+        "source": "synthetic"
+      }
+    },
+    {
+      "id": "rag_002",
+      "question": "What are the main components of a RAG system?",
+      "ground_truth": "The main components are: a retriever (for finding relevant documents), a vector database (for storing embeddings), and a generator (the LLM that produces the final response).",
+      "context": [
+        "A RAG system typically consists of three main components: the retriever, the vector store, and the generator.",
+        "The retriever uses embeddings to find semantically similar documents from the knowledge base.",
+        "The vector database stores document embeddings for efficient similarity search.",
+        "The generator LLM takes the retrieved context and the user query to produce the final answer."
+      ],
+      "metadata": {
+        "difficulty": "medium",
+        "domain": "ai",
+        "source": "synthetic"
+      }
+    },
+    {
+      "id": "rag_003",
+      "question": "How does chunking affect RAG performance?",
+      "ground_truth": "Chunking strategy significantly impacts RAG performance. Smaller chunks provide more precise retrieval but may lose context, while larger chunks maintain context but may introduce noise.",
+      "context": [
+        "Chunking is the process of breaking down documents into smaller pieces for embedding and retrieval.",
+        "The size of chunks affects the trade-off between precision and context preservation.",
+        "Common chunking strategies include fixed-size chunks, sentence-based chunks, and semantic chunks.",
+        "Optimal chunk size typically ranges from 256 to 1024 tokens, depending on the use case."
+      ],
+      "metadata": {
+        "difficulty": "medium",
+        "domain": "ai",
+        "source": "synthetic"
+      }
+    },
+    {
+      "id": "rag_004",
+      "question": "What is the difference between semantic search and keyword search in RAG?",
+      "ground_truth": "Semantic search uses embeddings to find conceptually similar content, while keyword search matches exact terms. Semantic search is better at understanding intent and context.",
+      "context": [
+        "Keyword search relies on exact or fuzzy matching of terms in the query and documents.",
+        "Semantic search uses vector embeddings to capture the meaning and context of text.",
+        "Semantic search can find relevant results even when exact keywords don't match.",
+        "Many modern RAG systems use hybrid search, combining both keyword and semantic approaches."
+      ],
+      "metadata": {
+        "difficulty": "easy",
+        "domain": "ai",
+        "source": "synthetic"
+      }
+    },
+    {
+      "id": "rag_005",
+      "question": "What are embedding models and why are they important for RAG?",
+      "ground_truth": "Embedding models convert text into numerical vectors that capture semantic meaning. They're crucial for RAG because they enable semantic similarity search in the retrieval step.",
+      "context": [
+        "Embedding models are neural networks that transform text into dense vector representations.",
+        "These vectors encode semantic information, allowing for similarity comparisons.",
+        "Popular embedding models include OpenAI's text-embedding-ada-002, Sentence Transformers, and Cohere embeddings.",
+        "The quality of embeddings directly impacts retrieval accuracy in RAG systems."
+      ],
+      "metadata": {
+        "difficulty": "medium",
+        "domain": "ai",
+        "source": "synthetic"
+      }
+    },
+    {
+      "id": "rag_006",
+      "question": "What is re-ranking in RAG and when should it be used?",
+      "ground_truth": "Re-ranking is a second-stage retrieval process that reorders initially retrieved documents using more sophisticated models. It's useful when initial retrieval returns many candidates and higher precision is needed.",
+      "context": [
+        "Re-ranking is an additional step that refines the order of retrieved documents.",
+        "Cross-encoder models are commonly used for re-ranking because they can better assess query-document relevance.",
+        "Re-ranking trades computation time for improved retrieval quality.",
+        "It's particularly effective when the initial retrieval step uses fast but less accurate methods."
+      ],
+      "metadata": {
+        "difficulty": "hard",
+        "domain": "ai",
+        "source": "synthetic"
+      }
+    },
+    {
+      "id": "rag_007",
+      "question": "How can RAG systems handle multi-hop reasoning questions?",
+      "ground_truth": "Multi-hop reasoning requires retrieving information from multiple sources and combining them. This can be achieved through iterative retrieval, query decomposition, or using specialized chains that retrieve and reason in steps.",
+      "context": [
+        "Multi-hop questions require synthesizing information from multiple documents.",
+        "Iterative retrieval approaches retrieve documents in multiple rounds, using intermediate results to inform subsequent queries.",
+        "Query decomposition breaks complex questions into simpler sub-questions.",
+        "Some advanced RAG systems use chain-of-thought prompting to guide the reasoning process."
+      ],
+      "metadata": {
+        "difficulty": "hard",
+        "domain": "ai",
+        "source": "synthetic"
+      }
+    },
+    {
+      "id": "rag_008",
+      "question": "What is the role of prompt engineering in RAG systems?",
+      "ground_truth": "Prompt engineering in RAG involves designing prompts that effectively incorporate retrieved context and guide the LLM to generate accurate, grounded responses. It includes context formatting and instruction design.",
+      "context": [
+        "Prompt engineering for RAG involves structuring how retrieved context is presented to the LLM.",
+        "Effective prompts clearly delineate between the context and the question.",
+        "Instructions should guide the model to base answers on the provided context.",
+        "Prompt design affects both answer quality and the model's tendency to hallucinate."
+      ],
+      "metadata": {
+        "difficulty": "medium",
+        "domain": "ai",
+        "source": "synthetic"
+      }
+    },
+    {
+      "id": "rag_009",
+      "question": "What are common failure modes of RAG systems?",
+      "ground_truth": "Common failures include: poor retrieval (missing relevant docs), hallucination (ignoring context), context overflow (too much information), and contradictory information in retrieved docs.",
+      "context": [
+        "RAG systems can fail when the retriever doesn't find relevant documents.",
+        "Even with good retrieval, LLMs may hallucinate or ignore the provided context.",
+        "Retrieving too many documents can exceed context limits or introduce noise.",
+        "Contradictory information in retrieved documents can confuse the generation step.",
+        "Outdated information in the knowledge base leads to incorrect answers."
+      ],
+      "metadata": {
+        "difficulty": "medium",
+        "domain": "ai",
+        "source": "synthetic"
+      }
+    },
+    {
+      "id": "rag_010",
+      "question": "How do you evaluate the quality of a RAG system?",
+      "ground_truth": "RAG evaluation involves multiple metrics: retrieval quality (precision, recall), answer quality (relevancy, faithfulness), and end-to-end performance. Frameworks like RAGAS provide automated evaluation.",
+      "context": [
+        "RAG evaluation requires assessing both retrieval and generation quality.",
+        "Retrieval metrics include precision, recall, and MRR (Mean Reciprocal Rank).",
+        "Generation quality is measured through relevancy, faithfulness, and correctness.",
+        "RAGAS is a framework that automates RAG evaluation using LLM-based judges.",
+        "Human evaluation is still important for assessing real-world performance."
+      ],
+      "metadata": {
+        "difficulty": "medium",
+        "domain": "ai",
+        "source": "synthetic"
+      }
+    }
+  ]
+}
+

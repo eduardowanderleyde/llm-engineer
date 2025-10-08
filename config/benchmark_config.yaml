@@ -1,0 +1,66 @@
+# Benchmark Configuration
+
+# Models to evaluate
+models:
+  - name: gpt-3.5-turbo
+    provider: openai
+    temperature: 0.0
+    max_tokens: 1000
+    
+  - name: gpt-4-turbo-preview
+    provider: openai
+    temperature: 0.0
+    max_tokens: 1000
+    
+  - name: claude-3-sonnet-20240229
+    provider: anthropic
+    temperature: 0.0
+    max_tokens: 1000
+
+# Tasks to run
+tasks:
+  - name: rag_qa
+    enabled: true
+    dataset: data/benchmarks/rag_qa.json
+    metrics:
+      - context_precision
+      - context_recall
+      - answer_relevancy
+      - faithfulness
+      
+  - name: summarization
+    enabled: true
+    dataset: data/benchmarks/summarization.json
+    metrics:
+      - conciseness
+      - coverage
+      - coherence
+      
+  - name: general_qa
+    enabled: true
+    dataset: data/benchmarks/general_qa.json
+    metrics:
+      - accuracy
+      - completeness
+
+# Evaluation settings
+evaluation:
+  batch_size: 5
+  parallel_requests: 3
+  retry_failed: true
+  save_intermediate: true
+  
+# Output settings
+output:
+  results_dir: data/results
+  save_format: 
+    - json
+    - csv
+  create_report: true
+  
+# Tracking
+tracking:
+  use_wandb: false
+  use_mlflow: false
+  log_predictions: true
+

@@ -1,0 +1,112 @@
+{
+  "name": "general_qa",
+  "type": "general_qa",
+  "description": "General question answering benchmark",
+  "metrics": [
+    "accuracy",
+    "completeness"
+  ],
+  "examples": [
+    {
+      "id": "qa_001",
+      "question": "What is the capital of France?",
+      "ground_truth": "Paris",
+      "metadata": {
+        "difficulty": "easy",
+        "domain": "geography",
+        "source": "synthetic"
+      }
+    },
+    {
+      "id": "qa_002",
+      "question": "Who wrote '1984'?",
+      "ground_truth": "George Orwell",
+      "metadata": {
+        "difficulty": "easy",
+        "domain": "literature",
+        "source": "synthetic"
+      }
+    },
+    {
+      "id": "qa_003",
+      "question": "What is the speed of light in vacuum?",
+      "ground_truth": "The speed of light in vacuum is approximately 299,792,458 meters per second, or about 300,000 kilometers per second.",
+      "metadata": {
+        "difficulty": "easy",
+        "domain": "physics",
+        "source": "synthetic"
+      }
+    },
+    {
+      "id": "qa_004",
+      "question": "Explain the difference between machine learning and deep learning.",
+      "ground_truth": "Machine learning is a broader field where algorithms learn patterns from data. Deep learning is a subset of machine learning that uses neural networks with multiple layers (deep neural networks) to learn hierarchical representations of data. Deep learning typically requires more data and computational power but can achieve superior performance on complex tasks like image and speech recognition.",
+      "metadata": {
+        "difficulty": "medium",
+        "domain": "ai",
+        "source": "synthetic"
+      }
+    },
+    {
+      "id": "qa_005",
+      "question": "What causes seasons on Earth?",
+      "ground_truth": "Seasons are caused by Earth's axial tilt of approximately 23.5 degrees relative to its orbital plane around the Sun. As Earth orbits the Sun, different hemispheres receive varying amounts of direct sunlight throughout the year. When a hemisphere is tilted toward the Sun, it experiences summer with longer days and more direct sunlight. When tilted away, it experiences winter with shorter days and less direct sunlight.",
+      "metadata": {
+        "difficulty": "medium",
+        "domain": "astronomy",
+        "source": "synthetic"
+      }
+    },
+    {
+      "id": "qa_006",
+      "question": "What is the difference between HTTP and HTTPS?",
+      "ground_truth": "HTTP (Hypertext Transfer Protocol) is an unencrypted protocol for transferring data between web browsers and servers. HTTPS (HTTP Secure) is the encrypted version that uses SSL/TLS to secure the connection, protecting data from interception and tampering. HTTPS ensures privacy, data integrity, and authentication, making it essential for secure communications, especially for sensitive information like passwords and financial data.",
+      "metadata": {
+        "difficulty": "easy",
+        "domain": "technology",
+        "source": "synthetic"
+      }
+    },
+    {
+      "id": "qa_007",
+      "question": "How does photosynthesis work?",
+      "ground_truth": "Photosynthesis is the process by which plants convert light energy into chemical energy. It occurs primarily in chloroplasts and involves two main stages: light-dependent reactions and light-independent reactions (Calvin cycle). During light-dependent reactions, chlorophyll absorbs sunlight, splitting water molecules to release oxygen and generate ATP and NADPH. The Calvin cycle then uses these products along with carbon dioxide to produce glucose and other sugars that serve as energy storage for the plant.",
+      "metadata": {
+        "difficulty": "medium",
+        "domain": "biology",
+        "source": "synthetic"
+      }
+    },
+    {
+      "id": "qa_008",
+      "question": "What is blockchain technology?",
+      "ground_truth": "Blockchain is a distributed ledger technology that records transactions across multiple computers in a way that makes the records difficult to alter retroactively. Each 'block' contains transaction data, a timestamp, and a cryptographic hash of the previous block, forming a 'chain'. This structure ensures transparency, security, and decentralization. Blockchain is the underlying technology for cryptocurrencies like Bitcoin but has applications in supply chain management, voting systems, and digital identity verification.",
+      "metadata": {
+        "difficulty": "medium",
+        "domain": "technology",
+        "source": "synthetic"
+      }
+    },
+    {
+      "id": "qa_009",
+      "question": "What is the Pythagorean theorem?",
+      "ground_truth": "The Pythagorean theorem states that in a right-angled triangle, the square of the length of the hypotenuse (the side opposite the right angle) is equal to the sum of squares of the lengths of the other two sides. It is expressed as a² + b² = c², where c is the hypotenuse and a and b are the other two sides.",
+      "metadata": {
+        "difficulty": "easy",
+        "domain": "mathematics",
+        "source": "synthetic"
+      }
+    },
+    {
+      "id": "qa_010",
+      "question": "How do vaccines work?",
+      "ground_truth": "Vaccines work by training the immune system to recognize and fight specific pathogens without causing the actual disease. They contain weakened, dead, or partial forms of a pathogen (like proteins or genetic material). When administered, the vaccine triggers an immune response, causing the body to produce antibodies and memory cells specific to that pathogen. If the person later encounters the real pathogen, their immune system can quickly recognize and eliminate it before it causes illness. This provides immunity without the risk of serious disease.",
+      "metadata": {
+        "difficulty": "medium",
+        "domain": "medical",
+        "source": "synthetic"
+      }
+    }
+  ]
+}
+
